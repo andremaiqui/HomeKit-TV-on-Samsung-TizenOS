@@ -68,7 +68,7 @@ No Vetro, vale manter ligado o bloqueio de atualização de firmware.
 
 ## Passo 2: instalar o plugin
 
-1. Baixe [`dist/homekit-tv-remote-1.0.vplugin`](dist/homekit-tv-remote-1.0.vplugin).
+1. Baixe o plugin em **Releases**.
 2. No painel do Vetro, abra **Vetro Shards**.
 3. Abra **Install from a file or develop a Shard** e ligue o **Developer mode**.
 4. Clique em **Choose a Shard file** e escolha o arquivo.
